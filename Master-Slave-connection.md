@@ -1,4 +1,4 @@
-# Network configuration to establish a Master/Slave connection
+# Tuto ROS - Network configuration to establish a Master/Slave connection
 
 > Link to youtube tutorial : https://www.youtube.com/watch?v=1KOrXSEDQ3k
 
