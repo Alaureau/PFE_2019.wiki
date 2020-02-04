@@ -11,6 +11,7 @@
      * [Camera ROS]
      * [Lidar gmapping and nav stack]
      * [Add points to virtual map]
+     * [Set up TF environment](https://github.com/Alaureau/PFE_2019/wiki/Setup-tensorflow-environment)
      * [Weed recognition]
      * [Embedded Inference]
    * [ELEC]
