@@ -36,20 +36,3 @@
 
  * [Miscellaneous]
    * [How to add an article or a tutorial](https://github.com/ECEBORG/Eurobot/wiki/%5BT-WIKI-0%5D-Create-a-new-page)
-
-Mecanic
-Wheelbase
-CAD Model
-Electronic
-Hardware
-Multiplexer
-Alimentation
-Software
-Install ubuntu 18 on raspi 4
-Set-up master/slave ROS
-Set-up Camera
-Set-up Lidar, gmapping and Navigation stack
-Add point of interested on virtual map
-Weed recognition
-Embedded Inference
-Subprojects
