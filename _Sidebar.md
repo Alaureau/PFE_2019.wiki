@@ -7,7 +7,7 @@
    * [CODE]
      * [Ubuntu 18 on raspi 4]
      * [ROS 101]
-     * [Master-Slave ROS]
+     * [Master-Slave ROS] (https://github.com/Alaureau/PFE_2019/wiki/Master-Slave-connection)
      * [Camera ROS]
      * [Lidar gmapping and nav stack]
      * [Add points to virtual map]
