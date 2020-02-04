@@ -1,5 +1,3 @@
-# Using yolo v3
-
 ## Objective:
 Use yolo v3 tensorflow 2 implementation by [zzh8829](https://github.com/zzh8829) for object detection
 
