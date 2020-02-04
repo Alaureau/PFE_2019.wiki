@@ -7,10 +7,11 @@ Install  the environment and the correct dependencies to train and run neural ne
 A PC running ubuntu 18, preferably with a [compatible GPU](https://developer.nvidia.com/cuda-gpus) 
 
 ## Steps:
-1. [Install NVIDIA GPU drivers](https://doc.ubuntu-fr.org/nvidia) 418.x or higher
-2. [Install CUDA](https://developer.nvidia.com/cuda-10.1-download-archive-base?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1810&target_type=runfilelocal) Toolkit 10.1 shipped with CUPTI
-3. [Install cuDNN](https://developer.nvidia.com/rdp/cudnn-archive) SDK 7.6 or higher
-4. [Install TensorRT](https://developer.nvidia.com/nvidia-tensorrt-6x-download) 6.0 to improve latency and throughput for inference on some models
+1. `pip install tensorflow` 
+2. [Install NVIDIA GPU drivers](https://doc.ubuntu-fr.org/nvidia) 418.x or higher
+3. [Install CUDA](https://developer.nvidia.com/cuda-10.1-download-archive-base?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1810&target_type=runfilelocal) Toolkit 10.1 shipped with CUPTI
+4. [Install cuDNN](https://developer.nvidia.com/rdp/cudnn-archive) SDK 7.6 or higher
+5. [Install TensorRT](https://developer.nvidia.com/nvidia-tensorrt-6x-download) 6.0 to improve latency and throughput for inference on some models
 
 ## Conclusion:
 **Try your tensorflow installation by running this in python:**  
