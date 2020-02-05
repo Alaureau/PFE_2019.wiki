@@ -5,7 +5,7 @@
      * [Wheelbase]
      * [CAD Model]
    * [CODE]
-     * [Ubuntu 18 on raspi 4]
+     * [Ubuntu 18 on raspi 4](https://github.com/Alaureau/PFE_2019/wiki/Tutoriel-pour-installer-ubuntu-melodic)
      * [ROS 101]
      * [Master-Slave ROS](https://github.com/Alaureau/PFE_2019/wiki/Master-Slave-connection)
      * [Camera ROS](https://github.com/Alaureau/PFE_2019/wiki/Running,-publishing-and-recording-camera-footage)
