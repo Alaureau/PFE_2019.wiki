@@ -69,8 +69,32 @@ running teleop_twist_keyboard.
 rosbag record -O mylaserdata /scan /tf
 ```
 
+Then kill rosbag instance with `Ctrl-C`.
+
+9. Convert it into proper map using gmapping
+```
+rosparam set use_sim_time true
+rosrun gmapping slam_gmapping scan:=scan
+```
+
+10. On another terminal
+```
+rosbag play --clock <name of the bag file>
+```
+
+11. When finished, save the map
+```
+rosrun map_server map_saver -f <map name>
+```
+
+12. Run the navigation stack
+```
+roslaunch juliette_2dnav move_base.launch
+```
+
+
 ## Conclusion:
-You should now have established a connection between your ROS instance and you should be able to remotely run rosnode from the slave with the ssh connection
+You should now have be able to control robot with `teleop`, record a rosbag, convert the bag into a map, save the map and launch the navigation stack.
 
 ## Tips:
 
