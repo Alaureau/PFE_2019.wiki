@@ -22,27 +22,53 @@ This tutorial explains how to control the robot with a keyboard command (teleop)
 
 
 ## Steps:
-1. The first thing to do is to [etablish a connection between the host and the rpi](https://github.com/Alaureau/PFE_2019/wiki/Master-Slave-connection). The rpi should be the ROS_MASTER_URI on both sides. Hostname should vary on each machine.
+1. Ensure that custum packages will be found
+```
+source ~/catkin_ws/devel/setup.bash 
+```
+
+2. The first thing to do is to [etablish a connection between the host and the rpi](https://github.com/Alaureau/PFE_2019/wiki/Master-Slave-connection). The rpi should be the ROS_MASTER_URI on both sides. Hostname should vary on each machine.
     * Command line to get your IP adress : `ifconfig`
     * Command line to open gedit : `gedit .bashrc`
 
-2. Write these three lines (at the end of the bashrc) in "Master" side
+3. Configure [ssh connection](https://github.com/Alaureau/PFE_2019/wiki/Master-Slave-connection) (in order to be the master with another computer)
+
+    * When all of this is done, type `roscore` on the Rpi (new terminal). 
+    * You can `Ctrl-Z` that process and type other commands if you are accessing the Rpi terminal through ssh shell connection.
+
+
+4. Check if the host can see that a ROS session has been launched on the Rpi 
+
 ```
-export ROS_MASTER_URI = http://localhost:11311
-export ROS_HOSTNAME=<IP_master>
-export ROS_IP=<IP_master>
+rostopic list
+```
+5. Now you can launch the basic functions of the robot including controller, odometry, scan and tf publishers
+
+    * This will start nodes on the two machines.
+    * You may need to change the [network machines](https://github.com/Alaureau/PFE_2019/wiki/Master-Slave-connection) in this file.
+
+6. On the host:
+```
+roslaunch juliette_2dnav juliette_configuration.launch --wait
+``` 
+
+If the T-rex is not started, the controller may crash. 
+So you can run it manually from the Rpi by typing `rosrun juliette_controller juliette_controller.py`
+
+
+7. To teleop the robot on the host (use the keys to move the robot)
+
+You just need to publish `geometry_msgs/Twist` message on the `/cmd_vel` topic. 
+
+```
+running teleop_twist_keyboard.
 ```
 
-3. Write these three lines (at the end of the bashrc) in "Slave" side
+8. Build a static map before starting autonomous navigation
 ```
-export ROS_MASTER_URI = http://<IP_master>:11311
-export ROS_HOSTNAME=<IP_slave>
-export ROS_IP=<IP_slave>
+rosbag record -O mylaserdata /scan /tf
 ```
-4. Establish a ssh connection (to telecontrol the Master) : open a new terminal
-```
-ssh <ROS_HOSTNAME>@<IP_master>
-```
+
 ## Conclusion:
 You should now have established a connection between your ROS instance and you should be able to remotely run rosnode from the slave with the ssh connection
 
