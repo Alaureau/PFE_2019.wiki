@@ -31,6 +31,10 @@ export ROS_IP=<IP_slave>
 ```
 ssh <ROS_HOSTNAME>@<IP_master>
 ```
+Write at the end of the `gedit .bashrc`
+```
+export ROSLAUNCH_SSH_UNKNOWN=1
+```
 ## Conclusion:
 You should now have established a connection between your ROS instance and you should be able to remotely run rosnode from the slave with the ssh connection
 
