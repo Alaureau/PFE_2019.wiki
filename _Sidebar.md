@@ -11,7 +11,7 @@
      * [Camera ROS](https://github.com/Alaureau/PFE_2019/wiki/Running,-publishing-and-recording-camera-footage)
      * [Lidar gmapping and nav stack]
      * [Add points to virtual map]
-     * [Simulate mapping] https://github.com/Alaureau/PFE_2019/wiki/Virtual-Map-with-RviZ-and-Gazebo
+     * [Simulate mapping] (https://github.com/Alaureau/PFE_2019/wiki/Virtual-Map-with-RviZ-and-Gazebo)
      * [Set up TF environment](https://github.com/Alaureau/PFE_2019/wiki/Setup-tensorflow-environment)
      * [Using-yolo-v3](https://github.com/Alaureau/PFE_2019/wiki/Object-Detection-with-yolo-v3)
      * [Weed recognition]
