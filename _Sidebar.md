@@ -9,7 +9,7 @@
      * [ROS 101]
      * [Master-Slave ROS](https://github.com/Alaureau/PFE_2019/wiki/Master-Slave-connection)
      * [Camera ROS](https://github.com/Alaureau/PFE_2019/wiki/Running,-publishing-and-recording-camera-footage)
-     * [Lidar gmapping and nav stack]
+     * [Lidar gmapping and nav stack](https://github.com/Alaureau/PFE_2019/wiki/Lidar,-gmapping-and-navigation-stack)
      * [Add points to virtual map]
      * [Simulate mapping](https://github.com/Alaureau/PFE_2019/wiki/Virtual-Map-with-RviZ-and-Gazebo)
      * [Set up TF environment](https://github.com/Alaureau/PFE_2019/wiki/Setup-tensorflow-environment)
