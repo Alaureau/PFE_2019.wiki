@@ -1,7 +1,7 @@
 # Welcome to PFE_2019 Wiki
-Welcome on the wiki page of our project. On this page you will find tutorials and explications for all the different parts of our project.
+Welcome on the wiki page of our project. On this page you will find tutorials and explanations on all parts of our project.
 
-Here are the firsts steps that you have to go through before starting to understand our project.
+Here are the first steps that you have to go through before starting to understand our project.
 
 ## 1. Install Linux
 1. [Install Linux on a computer](https://ubuntu.com/#download)
